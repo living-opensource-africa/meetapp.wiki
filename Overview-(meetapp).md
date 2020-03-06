@@ -2,7 +2,7 @@
 
 **Our mission is to foster the growth and use of Open Source Software in Zambia and Africa!**
 
-The meetapp is the **Living Open Source Foundation**, Open platform for video/audio/text/screen sharing.
+Meetapp is the **Living Open Source Foundation**, Open platform for video/audio/text/screen sharing.
 The app provides a class room like interface that allows people from anywhere to remotely attend training/meetups and meetings online.
 ***
 

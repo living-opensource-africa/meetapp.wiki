@@ -6,13 +6,12 @@ The meetup is the **Living Open Source Foundation**, Open platform for video/aud
 The app provides a class room like interface that allows people from anywhere to remotely attend training/meetups and meetings online.
 ***
 
-Our mission is to:
+Meetapp will be used to:
 
-* Create communities in countries where we have found motivated people
-* Organize events 
-* Provide course materials, certifications
-* Organize open source training and community building
-* Help to certify community members with world-wide recognized high-standard Linux Foundation certification 
+* Host events 
+* Host open source training and community building
+* Host community meetups
+* Broadcast meetups (On youtube)
 * Enable local talent to further educate and build the local communities.
 
 How meetapp helps us achieve the above:
